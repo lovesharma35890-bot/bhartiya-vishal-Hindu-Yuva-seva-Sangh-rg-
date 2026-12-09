@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>नियुक्ति पत्र तैयार करें</title>
+<style>
+body{font-family:Arial,'Noto Sans Devanagari',sans-serif;background:#f3f5f8;color:#202938;margin:0;line-height:1.7}header{background:#17385e;color:white;text-align:center;padding:22px 12px}main{max-width:850px;margin:20px auto;padding:0 12px}.panel,.paper{background:white;border:1px solid #dce2e9;border-radius:12px;padding:20px;margin:14px 0}label{display:block;font-weight:600;margin:10px 0}input,textarea{display:block;width:100%;padding:11px;border:1px solid #cbd3dc;border-radius:7px;font:inherit;box-sizing:border-box}button{border:0;border-radius:7px;padding:11px 16px;background:#7b2029;color:white;font-size:16px;margin:5px;cursor:pointer}.gold{background:#d7a64a;color:#172b43}.paper h2,.paper h3{text-align:center;color:#17385e}.paper p{margin:14px 0}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:600px){.row{grid-template-columns:1fr}}@media print{header,.panel,.actions{display:none!important}body{background:white}.paper{border:2px solid #ad8745;border-radius:0;margin:0;min-height:90vh}}
+</style></head><body><header><h1>भारतीय विशाल हिन्दू युवा सेवा संगठन रजि.</h1><div>नियुक्ति पत्र तैयार करने का पेज</div></header><main>
+<div class="panel"><h2>विवरण भरें</h2>
+<div class="row"><label>पत्रांक<input id="ref" placeholder="उदा. BVHYS/2026/001"></label><label>दिनांक<input id="date" type="date"></label></div>
+<label>नियुक्त व्यक्ति का नाम<input id="name"></label><label>पिता / पति का नाम<input id="father"></label><label>पूरा पता<textarea id="address" rows="2"></textarea></label>
+<div class="row"><label>पदनाम<input id="post"></label><label>कार्य क्षेत्र<input id="area" placeholder="राष्ट्रीय / प्रदेश / जिला / नगर"></label></div>
+<div class="row"><label>जनपद / जिला<input id="district"></label><label>राज्य<input id="state"></label></div>
+<div class="row"><label>कार्यकाल प्रारंभ<input id="start" type="date"></label><label>कार्यकाल समाप्त<input id="end" type="date"></label></div>
+<div class="actions"><button onclick="save()">इस डिवाइस में सेव करें</button><button class="gold" onclick="window.print()">प्रिंट / PDF बनाएं</button><button onclick="clearForm()">नया पत्र</button></div><p id="status" aria-live="polite"></p>
+</div>
+<div class="paper" id="letter"><h2>भारतीय विशाल हिन्दू युवा सेवा संगठन रजि.</h2><p style="text-align:center">राष्ट्रीय स्तर • सम्पूर्ण भारतवर्ष</p><h3>पदाधिकारी नियुक्ति पत्र</h3>
+<p>पत्रांक: <b id="v-ref">____________</b> &nbsp; दिनांक: <b id="v-date">____________</b></p>
+<p>प्रति,<br>श्री / श्रीमती <b id="v-name">________________________</b><br>पिता / पति का नाम: <b id="v-father">________________________</b><br>पता: <b id="v-address">________________________</b></p>
+<p><b>विषय: संगठन में पदाधिकारी के रूप में नियुक्ति के संबंध में।</b></p>
+<p>महोदय / महोदया,</p><p>संगठन के उद्देश्यों के प्रति आपकी सहमति एवं सामाजिक सेवा में रुचि को ध्यान में रखते हुए, सक्षम प्राधिकारी की स्वीकृति के अधीन आपको निम्नलिखित दायित्व हेतु नियुक्त किया जाता है:</p>
+<p>पदनाम: <b id="v-post">________________</b><br>कार्य क्षेत्र: <b id="v-area">________________</b><br>जनपद: <b id="v-district">________________</b><br>राज्य: <b id="v-state">________________</b><br>कार्यकाल: <b id="v-start">__________</b> से <b id="v-end">__________</b> तक अथवा संगठन के नियमों के अनुसार।</p>
+<p>आप संगठन के संविधान, नियमावली, अनुशासन एवं लागू कानूनों का पालन करते हुए निष्ठापूर्वक कार्य करेंगे। संगठन के नाम पर धन संग्रह, आधिकारिक घोषणा अथवा दस्तावेज जारी करने से पूर्व लिखित अनुमति आवश्यक होगी।</p><p>सादर,</p><div class="row"><p>संस्थापक<br><b>जय कुमार शर्मा</b><br>हस्ताक्षर: ______________</p><p>राष्ट्रीय अध्यक्ष<br><b>आयुष शर्मा</b><br>हस्ताक्षर / मुहर: ______________</p></div><p>राष्ट्रीय सचिव: <b>गौरव कुशवाहा</b> &nbsp; हस्ताक्षर: ______________</p><p>नियुक्त व्यक्ति की स्वीकृति: ____________________ &nbsp; दिनांक: __________</p>
+</div><p style="font-size:13px;color:#5d6673">नोट: सेव किया गया विवरण केवल इसी ब्राउज़र/डिवाइस में रहता है। यह निजी ऑनलाइन डेटाबेस या सुरक्षित एडमिन लॉगिन नहीं है। नियुक्ति केवल अधिकृत हस्ताक्षर और संगठन की स्वीकृति के बाद मान्य होगी।</p>
+</main><script>
+const ids=['ref','date','name','father','address','post','area','district','state','start','end'];
+function sync(){ids.forEach(k=>{let el=document.getElementById(k),out=document.getElementById('v-'+k);if(out)out.textContent=el.value||'________________';});['date','start','end'].forEach(k=>{let el=document.getElementById('v-'+k);if(el&&document.getElementById(k).value){let d=new Date(document.getElementById(k).value+'T00:00:00');el.textContent=d.toLocaleDateString('en-IN');}})}
+ids.forEach(k=>document.getElementById(k).addEventListener('input',sync));
+function save(){let data={};ids.forEach(k=>data[k]=document.getElementById(k).value);localStorage.setItem('orgAppointmentDraft',JSON.stringify(data));document.getElementById('status').textContent='इस डिवाइस के ब्राउज़र में ड्राफ्ट सेव हो गया।';}
+function clearForm(){if(!confirm('नया खाली पत्र शुरू करें?'))return;ids.forEach(k=>document.getElementById(k).value='');localStorage.removeItem('orgAppointmentDraft');sync();document.getElementById('status').textContent='नया पत्र तैयार है।';}
+try{let data=JSON.parse(localStorage.getItem('orgAppointmentDraft')||'null');if(data)ids.forEach(k=>document.getElementById(k).value=data[k]||'');}catch(e){}sync();
+</script></body></html>
