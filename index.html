@@ -94,7 +94,7 @@ footer{background:#202b3a;color:white;text-align:center;padding:24px 14px}.small
 </main><script>
 document.getElementById('memberForm').addEventListener('submit',function(e){
  e.preventDefault();const d=new FormData(this);
- const lines=['सदस्यता आवेदन - भारतीय विशाल हिन्दू युवा सेवा संगठन रजि.','नाम: '+d.get('name'),'पिता/पति: '+d.get('father),'जन्मतिथि: '+d.get('dob'),'मोबाइल: '+d.get('phone'),'ईमेल: '+(d.get('email')||'नहीं दिया'),'पता: '+d.get('address'),'राज्य: '+d.get('state'),'जिला: '+d.get('district'),'इच्छित सदस्यता/पद: '+(d.get('role')||'सामान्य सदस्य'),'शिक्षा: '+(d.get('education')||'नहीं दिया'),'प्रवेश शुल्क: ₹200 (भुगतान/रसीद सत्यापन लंबित)'];
+ const lines=['सदस्यता आवेदन - भारतीय विशाल हिन्दू युवा सेवा संगठन रजि.','नाम: '+d.get('name'),'पिता/पति: '+d.get('father'),'जन्मतिथि: '+d.get('dob'),'मोबाइल: '+d.get('phone'),'ईमेल: '+(d.get('email')||'नहीं दिया'),'पता: '+d.get('address'),'राज्य: '+d.get('state'),'जिला: '+d.get('district'),'इच्छित सदस्यता/पद: '+(d.get('role')||'सामान्य सदस्य'),'शिक्षा: '+(d.get('education')||'नहीं दिया'),'प्रवेश शुल्क: ₹200 (भुगतान/रसीद सत्यापन लंबित)'];
  window.open('https://wa.me/8287591848?text='+encodeURIComponent(lines.join('\\n')),'_blank');
 });
 </script><footer><b>भारतीय विशाल हिन्दू युवा सेवा संगठन रजि.</b><br>संस्थापक: जय कुमार शर्मा | राष्ट्रीय अध्यक्ष: आयुष शर्मा | राष्ट्रीय सचिव: गौरव कुशवाहा<br>© संगठन की आधिकारिक वेबसाइट</footer></body></html>
