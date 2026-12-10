@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lovesharma35890-bot.github.io/bhartiya-vishal-Hindu-Yuva-seva-Sangh-rg-/sitemap.xml
